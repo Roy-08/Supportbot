@@ -1,4 +1,4 @@
-<img width="392" height="293" alt="image" src="https://github.com/user-attachments/assets/71511950-ab12-4bc4-96a1-64ba023b0ed1" /># SupportBot
+
 
 **SupportBot** is a smart, web-based virtual assistant built with Python, Flask, and web technologies. It helps users instantly by answering questions, providing guidance, and troubleshooting common issues—making support faster, easier, and available 24/7.
 
