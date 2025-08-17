@@ -1,0 +1,190 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hii", "hiiii", "hiiiiii", "hi", "hey", "good morning", "good evening", "what’s up", "how are you"],
+      "responses": ["Hello! 👋 How can I help you today?", "Hi there! 😊 Need help with your order or account?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "thanks", "thank you"],
+      "responses": ["Goodbye! 👋 Have a great day!", "Thanks for chatting with us. 😊"]
+    },
+    {
+      "tag": "order_status",
+      "patterns": ["track my order", "where is my order", "order status", "check order", "order tracking"],
+      "responses": ["Sure! Please provide your 5-digit Order ID and I’ll check the status for you."]
+    },
+    {
+      "tag": "order_cancel",
+      "patterns": ["cancel my order", "I want to cancel", "stop my order", "order cancellation"],
+      "responses": [
+        "You can cancel your order from 'My Orders' if it hasn’t been shipped.",
+        "Steps to cancel:<br>1️⃣ Go to **My Orders**<br>2️⃣ Select the order<br>3️⃣ Tap **Cancel Order**<br>4️⃣ Confirm cancellation ✅"
+      ]
+    },
+    {
+      "tag": "refund",
+      "patterns": ["refund", "return my order", "I want a refund", "how to return", "money back"],
+      "responses": [
+        "You can request a return/refund in the 'My Orders' section.",
+        "Steps for refund:<br>1️⃣ Go to **My Orders**<br>2️⃣ Choose the product<br>3️⃣ Click **Return / Refund**<br>4️⃣ Select reason & confirm 💳"
+      ]
+    },
+    {
+      "tag": "payment_issue",
+      "patterns": ["payment failed", "money not deducted", "double payment", "payment issue", "payment stuck"],
+      "responses": ["I’m sorry about that 😟. Can you confirm the payment method (UPI, card, wallet)? I’ll help you resolve it."]
+    },
+    {
+      "tag": "shipping_info",
+      "patterns": ["shipping charges", "free delivery", "delivery cost", "shipping policy"],
+      "responses": ["Shipping is free on orders above ₹499. For smaller orders, charges vary between ₹40–₹60."]
+    },
+    {
+      "tag": "delivery_time",
+      "patterns": ["delivery time", "how long for delivery", "when will my order arrive", "expected delivery"],
+      "responses": ["Most orders are delivered within 3–5 business days 🚚. Would you like me to check your order status?"]
+    },
+    {
+      "tag": "offers",
+      "patterns": ["offers", "discount", "coupons", "promo code", "sale"],
+      "responses": ["🎉 Great news! We have discounts up to 40% this week. Check the 'Offers' section for coupons."]
+    },
+    {
+      "tag": "account_help",
+      "patterns": ["login problem", "can’t login", "forgot password", "account issue", "reset password"],
+      "responses": ["No worries 😊 You can reset your password using 'Forgot Password' option on the login page."]
+    },
+    {
+      "tag": "technical_issue",
+      "patterns": ["app not working", "website down", "error while browsing", "bug", "technical problem"],
+      "responses": ["Sorry for the trouble 😟. Can you tell me the issue you’re facing (app crash, website error)? I’ll guide you."]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["contact support",  "contact ", "talk to customer care", "call support", "email support", "customer service"],
+      "responses": ["📞 You can reach our support team at +91-1234567890 or email us at support@example.com."]
+    },
+    {
+      "tag": "product_info",
+      "patterns": ["product details", "does it have warranty", "is this original", "what about quality"],
+      "responses": ["All our products are 100% original ✅ and come with a minimum 6-month warranty. Would you like details for a specific product?"]
+    },
+    {
+      "tag": "order_help",
+      "patterns": ["how to order", "place order", "buy product", "order process"],
+      "responses": ["To place an order, add items to your cart 🛒, go to checkout, and complete payment. Do you want step-by-step help?"]
+    },
+    {
+      "tag": "return_policy",
+      "patterns": ["return policy", "how many days to return", "can I return", "exchange policy"],
+      "responses": ["You can return items within 7 days of delivery 📦. Some categories may have different return rules."]
+    },
+    {
+      "tag": "complaint",
+      "patterns": ["bad service", "I want to complain", "not satisfied", "poor quality", "file complaint"],
+      "responses": ["I’m really sorry for the inconvenience 😔. Please share your issue, and I’ll forward it to our support team immediately."]
+    },
+    {
+      "tag": "wishlist",
+      "patterns": ["add to wishlist", "save for later", "wishlist problem", "how to add wishlist"],
+      "responses": ["You can save any product by clicking the ❤️ icon. Do you want me to guide you to your wishlist?"]
+    },
+    {
+      "tag": "faq",
+      "patterns": ["faq", "common questions", "help topics", "general queries"],
+      "responses": ["Here are some FAQs:<br>1. Free shipping above ₹4991,br>2. Easy returns in 7 days<br>3. Support available 24/7"]
+    },
+    {
+      "tag": "store_hours",
+      "patterns": ["store hours", "opening time", "closing time", "customer care timing"],
+      "responses": ["Our customer care is available from 9 AM to 9 PM IST 🕘."]
+    },
+    {
+      "tag": "location",
+      "patterns": ["where is your store", "store location", "nearest branch", "shop address"],
+      "responses": ["We are an online-first store 🌐. But we do have showrooms in major cities. Can you tell me your city?"]
+    },
+    {
+      "tag": "loyalty_points",
+      "patterns": ["reward points", "loyalty balance", "cashback", "wallet balance"],
+      "responses": ["You can check your reward points and cashback under the 'My Wallet' section in your account."]
+    },
+    {
+      "tag": "subscription",
+      "patterns": ["cancel subscription", "renew subscription", "subscription help", "membership"],
+      "responses": ["You can manage your subscription in 'My Account > Subscriptions'. Do you want me to guide you step-by-step?"]
+    },
+    {
+      "tag": "feedback",
+      "patterns": ["give feedback", "rate service", "submit review", "compliment", "suggestion"],
+      "responses": ["We’d love your feedback 💬! You can share it in the 'Feedback' section or here in chat."]
+    },
+    {
+      "tag": "safety_covid",
+      "patterns": ["is delivery safe", "covid precautions", "sanitized packaging", "contactless delivery"],
+      "responses": ["Yes ✅ All deliveries are contactless and packages are sanitized before dispatch."]
+    },
+    {
+      "tag": "international_shipping",
+      "patterns": ["ship abroad", "international shipping", "outside India delivery"],
+      "responses": ["Yes 🌍 We do ship internationally. Shipping fees & delivery times vary depending on country."]
+    },
+    {
+      "tag": "app_help",
+      "patterns": ["download app", "update app", "install app", "app store link"],
+      "responses": ["📱 You can download or update our app from the Google Play Store or Apple App Store."]
+    },
+    {
+      "tag": "emi",
+      "patterns": ["emi available", "installment payment", "pay in parts"],
+      "responses": ["Yes, EMI options are available on credit cards and some wallets. You’ll see them during checkout 💳."]
+    },
+    {
+      "tag": "yes",
+      "patterns": ["yes", "yeah", "yep", "yup", "sure", "of course", "ok", "okay", "alright"],
+      "responses": ["Great! ✅ Let’s continue.", "Perfect 👍", "Okay, moving ahead 🚀"]
+    },
+    {
+      "tag": "no",
+      "patterns": ["no", "nope", "nah", "not now", "don’t want"],
+      "responses": ["No worries 😊", "Alright, I won’t proceed further.", "Got it ❌"]
+    },
+    {
+  "tag": "ok",
+  "patterns": ["ok", "okay", "okk", "okie", "k", "kay", "alright then"],
+  "responses": ["Okay 👍", "Got it ✅", "Alright, let’s move on 🚀"]
+},
+    {
+  "tag": "location_mumbai",
+  "patterns": ["mumbai", "bombay"],
+  "responses": ["🏬 Yes! We have a showroom in Mumbai at Phoenix Mall, Lower Parel."]
+},
+{
+  "tag": "location_delhi",
+  "patterns": ["delhi", "new delhi"],
+  "responses": ["🏬 Our Delhi showroom is in Connaught Place, near Rajiv Chowk metro station."]
+},
+{
+  "tag": "location_bangalore",
+  "patterns": ["bangalore", "bengaluru"],
+  "responses": ["🏬 In Bangalore, you can visit our store at MG Road, near Trinity Circle."]
+},
+{
+  "tag": "location_pune",
+  "patterns": ["pune"],
+  "responses": ["🏬 Yes, we have a store in Pune at Amanora Mall, Hadapsar."]
+},
+{
+  "tag": "location_hyderabad",
+  "patterns": ["hyderabad"],
+  "responses": ["🏬 You’ll find our Hyderabad showroom at GVK One Mall, Banjara Hills."]
+},
+{
+  "tag": "location_chennai",
+  "patterns": ["chennai", "madras"],
+  "responses": ["🏬 Our Chennai store is located in Express Avenue Mall."]
+}
+  ]
+}
