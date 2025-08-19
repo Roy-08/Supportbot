@@ -23,17 +23,27 @@
   ```bash
   cd Supportbot
 ```
+3. Create & activate virtual environment (recommended)
+```bash
+# Create venv
+python -m venv venv
 
-3. Install dependencies:
+# Activate (Windows)
+venv\Scripts\activate
+
+# Activate (Mac/Linux)
+source venv/bin/activate
+```
+4. Install dependencies:
   ```bash 
 pip install -r requirements.txt
 ```
-4. Run the app:
+5. Run the app:
   ```bash
   python app.py
 ```
 
-5. If requirements are not installing, install libraries individually:
+6. If requirements are not installing, install libraries individually:
 ```bash
 pip install flask nlu
 ```
